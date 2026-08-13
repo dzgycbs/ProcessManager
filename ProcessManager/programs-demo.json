@@ -1,0 +1,21 @@
+[
+    {
+        "description": "调度器测试",
+        "executable": "FutuScheduler.exe",
+        "arguments": "-config config.json -port 8080",
+        "start_script": "start.bat",
+        "stop_script": "stop.bat",
+        "working_dir": "D:\\zhihao\\jingcheng\\FutuScheduler\\x64\\Debug",
+        "window_title": "调度器测试"
+    },
+    {
+        "description": "keep - 保持连接",
+        "executable": "keep.exe",
+        "arguments": "http://10.10.80.44:3000",
+        "start_script": "start.bat",
+        "stop_script": "stop.bat",
+        "working_dir": "D:\\MyTool\\keep",
+        "window_title": "keep保持连接"
+    }
+]
+
